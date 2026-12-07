@@ -19,7 +19,7 @@ def get_project_hotlink_report(files: str) -> list:
             result = f"fail: {filename} has {len(hotlinks)} hotlinked images"
         else:
             result = expected
-        results.append((expected, results))
+        results.append((expected, result))
     return results
 
 
