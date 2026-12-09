@@ -66,11 +66,12 @@ advanced_properties_goals = {
         },
         "main": {
             "properties": ("display",
+                           "flex-wrap",
                            "justify-content",
                            "align-items",
                            "flex-flow",
                            "flex-direction"),
-            "min_required": 2,
+            "min_required": 3,
         }
     }
 advanced_properties_report = css.get_properties_applied_report(
